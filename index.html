@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Power of Natural Intelligence (இயற்கை அறிவாற்றல்) and Food Habitome</title>
+    <style>
+        /* அடிப்படை ஸ்டைல்கள் */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Latha", "Meera";
+            line-height: 1.8;
+            background-color: #f8f9fa; /* மென்மையான பின்னணி நிறம் */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        
+        /* பக்கத்தின் முக்கிய கண்டெய்னர் */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+            border: 1px solid #e0e0e0;
+            overflow: hidden; /* பேனர் படத்திற்கு இது முக்கியம் */
+        }
+        
+        /* பேனர் படத்திற்கான ஸ்டைல் */
+        .banner-image {
+            width: 100%;
+            height: auto; /* விகிதத்தை பராமரிக்க */
+            display: block;
+        }
+
+        /* உள்ளடக்கத்திற்கான பேடிங் (Padding) */
+        .content-padding {
+            padding: 25px 40px;
+        }
+
+        /* தலைப்பு H1 */
+        h1 {
+            text-align: center;
+            color: #0056b3; /* Y-Diet பிராண்ட் நிறம் */
+            font-size: 2.2em;
+            border-bottom: 3px solid #0056b3;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* துணைத் தலைப்புகள் H2 */
+        h2 {
+            font-size: 1.8em;
+            color: #007bff; /* சற்று பிரகாசமான நீலம் */
+            border-bottom: 1px solid #dee2e6;
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        /* உட்பிரிவுத் தலைப்புகள் H3 */
+        h3 {
+            font-size: 1.4em;
+            color: #1a3a5a;
+            margin-top: 30px;
+        }
+
+        /* பத்திகள் (Paragraphs) */
+        p {
+            font-size: 1.1em;
+            margin-bottom: 1.5em;
+        }
+
+        /* காரணங்களின் பட்டியல் */
+        .reason-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .reason-list li {
+            position: relative;
+            background-color: #f4f8ff; /* மிகவும் மெல்லிய நீல நிறம் */
+            margin-bottom: 12px;
+            padding: 18px;
+            padding-left: 30px;
+            border-radius: 8px;
+            border-left: 6px solid #0056b3;
+            font-size: 1.1em;
+        }
+        .reason-list strong {
+            color: #004085; /* அடர் நீலம் */
+        }
+
+        /* Smart Swap விளக்கப் பெட்டி */
+        .swap-box {
+            background: #fffaf0; /* மென்மையான ஆரஞ்சு நிறம் */
+            border: 1px dashed #fd7e14;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        .swap-box p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+        /* 'பழைய பழக்கம்' மற்றும் 'Y-Diet Swap' ஐ முன்னிலைப்படுத்த */
+        .swap-box strong {
+            color: #d9534f; /* சிவப்பு நிறம் - பழைய பழக்கம் */
+        }
+        .swap-box strong.y-diet {
+            color: #28a745; /* பச்சை நிறம் - Y-Diet தீர்வு */
+        }
+        .swap-box .ritual-swap {
+            font-weight: bold;
+            color: #0056b3;
+        }
+        
+        /* முக்கிய குறிப்புகளை முன்னிலைப்படுத்த */
+        strong {
+            color: #d9534f; /* முக்கியமான வார்த்தைகளுக்கு சிவப்பு */
+        }
+        
+        /* புதிய அடிக்குறிப்பு (Footer) ஸ்டைல் */
+        footer {
+            text-align: center;
+            padding: 30px 40px; /* பேடிங் அதிகரிப்பு */
+            border-top: 2px solid #eee; /* தடிமனான கோடு */
+            font-size: 0.95em; /* சற்று பெரிய எழுத்து */
+            color: #555;
+            line-height: 1.7; /* சிறந்த வரி இடைவெளி */
+        }
+        footer p {
+            font-size: 1em; /* அடிக்குறிப்பு பத்திக்கு நிலையான அளவு */
+            margin-bottom: 12px;
+        }
+        footer p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* --- மொபைல்-நட்பு (Mobile-Friendly) ஸ்டைல்கள் --- */
+        @media (max-width: 600px) {
+            body {
+                background-color: #ffffff; /* மொபைலில் பின்னணி நிறத்தை வெள்ளையாக மாற்றுதல் */
+            }
+            
+            .container {
+                margin: 0;
+                border-radius: 0;
+                box-shadow: none;
+                border: none;
+            }
+
+            .content-padding {
+                padding: 20px 20px; /* மொபைலுக்கான பேடிங் குறைப்பு */
+            }
+
+            h1 {
+                font-size: 1.9em; /* எழுத்து அளவை சரிசெய்தல் */
+            }
+
+            h2 {
+                font-size: 1.6em;
+            }
+
+            h3 {
+                font-size: 1.3em;
+            }
+
+            p, .reason-list li {
+                font-size: 1.05em; /* மொபைலில் படிக்க எளிதாக */
+            }
+            
+            .reason-list li {
+                padding: 15px;
+                padding-left: 20px;
+            }
+
+            footer {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <img src="banner.png" alt="Y-Diet Banner" class="banner-image">
+
+        <div class="content-padding">
+    
+            <h1> Power of Natural Intelligence (இயற்கை அறிவாற்றல்) and Food Habitome</h1>
+
+            <p>நாம் கிழக்கு தத்துவங்களில் (Eastern philosophies) படித்தது போல, நமது உடல் 120 ஆண்டுகள் வாழ்வதற்காக வடிவமைக்கப்பட்டுள்ளது என்பது உண்மைதான். ஆனால், இந்தியாவில் நமது சராசரி ஆயுட்காலம் 60-75 ஆக சுருங்கிவிட்டது.</p>
+            
+            <p>இதற்கு காரணம் நமது "Natural Intelligence" இன் தோல்வி அல்ல, மாறாக நமது <strong>"Habitual Intelligence" ஐ தவறாக வழிநடத்துவது (Misdirecting)</strong> ஆகும். குறிப்பாக, நமது <strong>"Food Habitome"</strong> (உணவுப் பழக்கவழக்கங்களின் தொகுப்பு) முற்றிலும் <strong>சீரற்றுக் (Misalignment)</strong> கிடப்பதுதான் முக்கிய காரணம்.</p>
+
+            <h2>🧠 நமது "Habitual Intelligence" தவறாக வழிநடத்தப்படுவதற்கான காரணங்கள்</h2>
+            <ul class="reason-list">
+                <li><strong>மாயை (Marketing Maya):</strong> நாம் அறிவை விட விளம்பரங்களால் அதிகம் வழிநடத்தப்படுகிறோம். ஆரோக்கியமற்ற உணவுகள் (Junk Foods, Sugary Drinks) "மகிழ்ச்சி," "ஆற்றல்," "நவீன வாழ்க்கை முறை" என்ற மாயைக்குள் விற்கப்படுகின்றன.</li>
+                <li><strong>வசதி > விழிப்புணர்வு (Convenience over Consciousness):</strong> நமது புத்திசாலித்தனம், சமைப்பதற்குப் பதிலாக, எளிதாகவும் வேகமாகவும் கிடைப்பதை (Processed & Packaged Foods) தேர்ந்தெடுக்கிறது. இது ஒரு தற்காலிக வசதிக்காக நீண்ட கால ஆரோக்கியத்தை பலியிடுகிறது.</li>
+                <li><strong>சுவை அடிமைத்தனம் (Hyper-Palatability):</strong> நவீன உணவுகள் நமது சுவை நரம்புகளைத் தூண்டுவதற்காகவே (அதிக உப்பு, சர்க்கரை, கொழுப்பு) வடிவமைக்கப்பட்டுள்ளன. இது நமது மூளையின் "Reward System"-ஐ Hack செய்து, இயற்கையான, சத்விக (Sattvic) உணவுகளை சலிப்பூட்டுகிறது.</li>
+                <li><strong>பாரம்பரிய ஞானம் இழப்பு (Loss of Traditional Wisdom):</strong> ஜப்பானியர்கள் மற்றும் மத்திய தரைக்கடல் மக்கள் (Mediterraneans) போலல்லாமல், நவீன தமிழர்கள் தங்கள் பாரம்பரிய உணவு முறைகளின் (சிறுதானியங்கள், பருப்பு வகைகள், புளித்த உணவுகள்) பின்னால் உள்ள அறிவியலை மறந்துவிட்டனர்.</li>
+                <li><strong>மன அழுத்தத்தை உணவால் கையாளுதல் (Stress-Based Eating):</strong> நாம் பசிக்காக சாப்பிடுவதை விட, மன அழுத்தத்தைக் (Stress) குறைக்கவும், கோபத்தை (Angry) குறைக்கவும் சாப்பிடுகிறோம். இதுவே <strong>"Hangry" (Hungry + Angry)</strong> சுழற்சி. இது அறிவின் செயல்பாடு அல்ல, இது "ஆணவத்தின்" (Anavam) எதிர்வினை.</li>
+            </ul>
+
+            <h2>🤔 ஏன் ஜப்பானியர்கள் & மத்திய தரைக்கடல் மக்கள் வேறுபடுகிறார்கள்?</h2>
+            <p>சுருக்கமாக, அவர்களின் <strong>"Community Habitome"</strong> (சமூகப் பழக்கவழக்கங்கள்) இன்னும் வலுவாக உள்ளது. அவர்களின் பாரம்பரிய உணவுகளே (மீன், ஆலிவ் எண்ணெய், காய்கறிகள், சோயா) அவர்களுக்கு எளிதான (Convenient) தேர்வாக இருக்கிறது. அவர்களின் சூழல் (Environment) ஆரோக்கியமான பழக்கவழக்கங்களுக்கு சாதகமாக வடிவமைக்கப்பட்டுள்ளது.</p>
+
+            <h2>✅ Y-Diet எப்படி "Smart Swap" மூலம் Habitome-ஐ Reprogram செய்கிறது?</h2>
+            <p>"Habitome"-ஐ மாற்றுவது என்பது ஒரு பழக்கத்தை நிறுத்துவது அல்ல; அது ஒரு <strong>பழக்கத்தை மாற்றுவது (Replacing)</strong>. Y-Diet இதை <strong>"Smart Swap"</strong> (புத்திசாலித்தனமான மாற்று) மூலம் மிகச்சரியாக செய்கிறது.</p>
+
+            <h3>1. பழைய பழக்கத்தை உடைக்காமல், மாற்றுதல் (Replacing the Ritual)</h3>
+            <p>ஒவ்வொரு பழக்கத்திற்கும் ஒரு Trigger (தூண்டுதல்), Ritual (செயல்), Reward (பரிசு) உண்டு.</p>
+            <div class="swap-box">
+                <p><strong>பழைய பழக்கம்:</strong> [Trigger: மாலை 4 மணி, சோர்வு] ➔ [Ritual: டீ + சர்க்கரை பிஸ்கட்] ➔ [Reward: தற்காலிக சர்க்கரை ஆற்றல் (Sugar Rush)]</p>
+                <hr style="border:0; border-top: 1px solid #fde0c3;">
+                <p><strong class="y-diet">Y-Diet Smart Swap:</strong> [Trigger: மாலை 4 மணி, சோர்வு] ➔ [<span class="ritual-swap">Ritual (Swap): மூலிகை தேநீர் / சுக்கு மல்லி காபி + சிறுதானிய லட்டு / வறுத்த பருப்புகள்</span>] ➔ [<strong class="y-diet">Reward:</strong> நிலையான ஆற்றல் (Sustained Energy) + மனத் தெளிவு]</p>
+            </div>
+
+            <h3>2. உணர்வுகளை ஏமாற்றாமல், திருப்திப்படுத்துதல் (Satisfying Cravings Smartly)</h3>
+            <p>Y-Diet சுவையான உணவுகளைத் தவிர்க்கச் சொல்வதில்லை. அதற்கு பதிலாக, அது "சுவையின் ஆதாரத்தை" மாற்றுகிறது.</p>
+            <p><strong>Smart Swap:</strong> வெள்ளை சர்க்கரைக்கு (White Sugar) பதிலாக <span class="ritual-swap">பனை வெல்லம் (Palm Jaggery) அல்லது தேன்</span>. சுத்திகரிக்கப்பட்ட எண்ணெய்க்கு (Refined Oil) பதிலாக <span class="ritual-swap">மரச்செக்கு எண்ணெய் (Wood-pressed Oil)</span>.</p>
+
+            <h3>3. உடலியல் ரீதியாக மாற்றுதல் (Changing the Physiology)</h3>
+            <p>Y-Diet இன் "Smart Swaps" (உதாரணமாக, அரிசிக்கு பதிலாக சிறுதானியங்கள்) நமது <strong>Habitome-Gut-Brain Axis</strong> ஐ சரிசெய்கிறது.</p>
+            <p>இது குடல் ஆரோக்கியத்தை மேம்படுத்துகிறது. உங்கள் குடல் ஆரோக்கியமாக இருக்கும்போது, உங்கள் மூளை ஆரோக்கியமற்ற உணவுகளுக்கான ஏக்கத்தை (Cravings) குறைக்கிறது. இது <strong>"Hangry"</strong> சுழற்சியை உடைக்கிறது.</p>
+
+            <h3>4. புதிய அடையாளத்தை உருவாக்குதல் (Building a New Habitual Identity)</h3>
+            <p>தொடர்ச்சியான "Smart Swaps" மூலம், உங்கள் "Habitual Identity" மாறுகிறது.</p>
+            <p>"நான் சர்க்கரையை விரும்புபவன்" என்ற அடையாளத்திலிருந்து, <strong class="y-diet">"நான் என் உடலுக்கு ஆற்றல் தரும் சத்தான உணவை விரும்புபவன்"</strong> என்ற புதிய அடையாளம் (Habitual Identity) உருவாகிறது. இதுவே நிரந்தரமான Reprogramming.</p>
+
+            <h2 style="border-top: 2px solid #0056b3; padding-top: 20px; margin-top: 50px; text-align: center; color: #0056b3;">முடிவுரை</h2>
+            <p style="text-align: center; font-size: 1.2em; font-weight: 500;">சுருக்கமாக, Y-Diet உங்கள் தற்போதைய பழக்கவழக்கங்களுடன் சண்டையிடச் சொல்லவில்லை; மாறாக, அது அந்த பழக்கங்களின் ஆற்றலை "Smart Swaps" மூலம் புத்திசாலித்தனமாக திசை திருப்புகிறது. இது உங்கள் "Habitual Intelligence"-ஐ உங்கள் உடலின் 120 ஆண்டு கால ஆற்றலுடன் மீண்டும் இணைக்கிறது.</p>
+
+        </div> <footer>
+            <p><strong>Y2Z Life Systems (Y-Diet Project)</strong></p>
+            <p><strong>Disclaimer:</strong> இங்கு பகிரப்படுபவை பொதுக் கல்விக்கான வழிகாட்டுதல்கள் மட்டுமே. உங்கள் உடல்நிலைக்கு ஏற்ற உணவு முறை மற்றும் பழக்கவழக்கங்களை அறிய, விரைவில் வெளிவரும் Y2Z-ன் 'Personalized Lifestyle and Diet Pattern' திட்டத்தைப் பயன்படுத்தலாம்.</p>
+            <p>இது ஒரு தனிமனித, சமூக, தொழில்முறை மற்றும் ஆன்மிக மேம்பாட்டை ஒருங்கிணைந்த சுய-கற்றல் அமைப்பு (Self-Learning Integrated System).</p>
+            <p>&copy; 2025 Y2Z Life Systems</p>
+        </footer>
+        
+    </div> </body>
+</html>
